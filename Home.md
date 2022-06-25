@@ -26,7 +26,9 @@ Structured programming practices should have the following qualities
 * Code blocks with one entry and one exit point
 * Soundness and completeness
 
-# Funcitons
-I have already talked about the first two properties in this article.  I discussed reusable components, but I did not tell about how it is represented in software. Functions are named representations of reusable components. 
+# Functions
+I have already talked about the first two properties in this article.  I discussed reusable components, but I did not tell about how it is represented in software. Functions are fundamental blocks of abstraction. The function gives a name for an abstraction. This helps us to reason about a software programme.  A well-defined pure function gives a better locality of reasoning. The word pure is very important here. It tells that the function has no side effects and it consistently gives the same output for the same inputs. Though the purity of a function is not mandated in structured programming, from the locality of reasoning point of view it is very important to obey the purity principle. A reusable component in its concise form should obey single functionality principles. If we have such functions, it is context insensitive and always does the same semantic computation irrespective of the values of its arguments. Then the name of the function becomes the name for an abstraction. Thus we get a named abstraction that we can talk and reason about. 
+A function has a single entry and single exit point. When you call a function it always enters through one door. and it is always returned to the caller in the same manner. 
+A function implements its behaviour using a simple control structure. We never use the goto statement with in function to arbitrarily jump to another location in another function. We always use well-defined control statements such as loops(Repetition), if(selection) and for. Thus a function exhibits the soundness and completeness properties of structured programming.    
 
 
